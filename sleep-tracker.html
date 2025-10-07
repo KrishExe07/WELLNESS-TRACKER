@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Sleep Tracker - Wellness Tracker</title>
+</head>
+<body>
+
+  <header>
+    <h1> Sleep Tracker</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a> |
+      <a href="mood-log.html">Mood Log</a> |
+      <a href="diet-log.html">Diet Log</a> |
+      <a href="mindfulness.html">Mindfulness Room</a> |
+      <a href="quotes.html">Quotes</a> |
+      <a href="profile.html">Profile</a>
+      <div class="logo-container">
+  <img src="images/vecteezy_human-fitness-wellness-logo_6723794.jpg" alt="Wellness Tracker Logo" class="logo" />
+</div>
+
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Log Your Sleep</h2>
+      <form action="#" method="post">
+        <label for="bedtime">Bedtime:</label><br/>
+        <input type="time" id="bedtime" name="bedtime" required><br/><br/>
+
+        <label for="wakeup">Wake-up Time:</label><br/>
+        <input type="time" id="wakeup" name="wakeup" required><br/><br/>
+
+        <label for="hours">Total Hours Slept:</label><br/>
+        <input type="number" id="hours" name="hours" step="0.1" min="0" max="24"><br/><br/>
+
+        <button type="submit">Log Sleep</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Recent Sleep Logs</h3>
+      <table border="1">
+        <tr>
+          <th>Date</th>
+          <th>Bedtime</th>
+          <th>Wake-up</th>
+          <th>Hours</th>
+        </tr>
+        <tr>
+          <td>June 29, 2025</td>
+          <td>11:30 PM</td>
+          <td>6:30 AM</td>
+          <td>7.0</td>
+        </tr>
+        <tr>
+          <td>June 28, 2025</td>
+          <td>12:00 AM</td>
+          <td>7:00 AM</td>
+          <td>7.0</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h3> Weekly Sleep Goal</h3>
+      <label>Sleep Progress:</label><br/>
+      <progress value="35" max="56"></progress> (35/56 hours this week)
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wellness Tracker | Track Sleep, Feel Better</p>
+  </footer>
+ <script src="app.js"></script>
+</body>
+</html>

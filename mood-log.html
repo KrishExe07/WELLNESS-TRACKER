@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Mood Log - Wellness Tracker</title>
+</head>
+<body>
+
+  <header>
+    <h1> Mood Log</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a> |
+      <a href="sleep-tracker.html">Sleep Tracker</a> |
+      <a href="diet-log.html">Diet Log</a> |
+      <a href="mindfulness.html">Mindfulness Room</a> |
+      <a href="quotes.html">Quotes</a> |
+      <a href="profile.html">Profile</a>
+      <div class="logo-container">
+  <img src="images/vecteezy_human-fitness-wellness-logo_6723794.jpg" alt="Wellness Tracker Logo" class="logo" />
+</div>
+
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Log Your Current Mood</h2>
+      <form action="#" method="post">
+        <label for="mood">Select Mood:</label><br/>
+        <input type="radio" id="happy" name="mood" value="Happy">  Happy<br/>
+        <input type="radio" id="sad" name="mood" value="Sad">  Sad<br/>
+        <input type="radio" id="angry" name="mood" value="Angry">  Angry<br/>
+        <input type="radio" id="tired" name="mood" value="Tired">  Tired<br/>
+        <input type="radio" id="excited" name="mood" value="Excited">  Excited<br/><br/>
+
+        <label for="note">Add Note (optional):</label><br/>
+        <textarea id="note" name="note" rows="4" cols="40" placeholder="Write about your day..."></textarea><br/><br/>
+
+        <button type="submit">Submit Mood</button>
+      </form>
+    </section>
+
+    <section>
+      <h3> Mood History (Past Entries)</h3>
+      <table border="1">
+        <tr>
+          <th>Date</th>
+          <th>Mood</th>
+          <th>Note</th>
+        </tr>
+        <tr>
+          <td>June 28, 2025</td>
+          <td> Happy</td>
+          <td>Had a great day at college!</td>
+        </tr>
+        <tr>
+          <td>June 27, 2025</td>
+          <td> Sad</td>
+          <td>Felt stressed with assignments.</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wellness Tracker | Mood Monitoring for Better Days</p>
+  </footer>
+ <script src="app.js"></script>
+</body>
+</html>
